@@ -1,0 +1,2 @@
+# 37komutlardizisi
+komutlardizisi
